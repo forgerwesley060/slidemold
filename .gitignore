@@ -1,0 +1,35 @@
+# Local runtime, libraries, and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+demo_data/
+user_data/
+originals/
+generated/
+
+# Build output and private development material
+build/
+dist/
+release/
+tmp/
+output/
+private/
+*conversation*
+*对话*
+*提交说明*
+*.log
+*.pem
+*.key
+*.pfx
+.DS_Store
+Thumbs.db
+
+# Editors and local settings
+.idea/
+.vscode/
